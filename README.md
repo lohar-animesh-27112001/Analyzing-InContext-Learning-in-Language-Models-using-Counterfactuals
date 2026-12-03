@@ -17,3 +17,7 @@ This research presents a comprehensive analysis of the competitive dynamics betw
     pip install -r requirements.txt
   #### Model: TinyLlama/TinyLlama-1.1B-Chat-v1.0, Number of Samples: 1000
     python test_model.py --dataset ./Data/gpt2_with_questions_merged.json --model "TinyLlama/TinyLlama-1.1B-Chat-v1.0" --max_samples 1000
+## Published Paper: Prompt-Induced Competition Between Context and Parametric Memory in Language Models
+  ### Accepted By: ACM IKDD CODS 2026 – 14th International Conference on Data Science
+  [Published_Research_Paper-16_Prompt_Induced_Competition.pdf](https://github.com/user-attachments/files/35785104/Published_Research_Paper-16_Prompt_Induced_Competition.pdf)
+
